@@ -1,0 +1,19 @@
+extend base.pug 
+block scripts 
+    script(src='/static/index.js')
+block style 
+    style 
+        include ../static/style.css
+        include ../static/styleContact.css
+
+block content 
+        div.main
+            h2 Contact Us
+            form(action="/contact" autocomplete="new-password " method="post" class="myform")
+                input(type="text"  autocomplete="new-password " class="myInput" name="name" placeholder="Enter your name") 
+                input(type="phone" autocomplete="new-password "  class="myInput" name="phone" placeholder="Enter your contact") 
+                input(type="email" autocomplete="new-password "  class="myInput" name="email" placeholder="Enter your email") 
+                input(type="text"  autocomplete="new-password " class="myInput" name="address" placeholder="Enter your address")
+                input(type="text"  autocomplete="new-password " class="myInput" name="desc" placeholder="Enter your query ") 
+                button.btn 
+                    | Submit

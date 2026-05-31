@@ -1,0 +1,75 @@
+.main{
+        background: linear-gradient(to right, #fa85f7, #50adf2);
+min-height: 100vh;
+}
+.cardclass{
+    border: 2px solid rgba(255,255, 255, 0.08);
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    min-height: 350px;
+    width: 400px;
+    padding: 20px;
+    box-sizing: border-box;
+    margin: 10px 0px;
+    border-radius: 10px;
+
+}
+.cardclass:hover{
+    transform: scale(1.04);
+    box-shadow: 0 0 25px #5d5161;
+}
+.cardclass h2{
+    text-align: center;
+    margin: 10px 0px;
+            font-family: Arial, Helvetica, sans-serif
+
+}
+button{
+    width: 150px;
+    margin: auto;
+    cursor: pointer;
+        font-family: "Luckiest Guy", cursive;
+        color: #EAEAEA;
+        background-color: #8d42ab;
+        outline: none;
+        padding: 10px 0px;
+        border-radius: 8px;
+        border: none;
+        transition: 0.3s;
+
+
+}
+button:hover{
+    transform: scale(1.05);
+        box-shadow: 0 0 20px #A908E9;
+
+}
+    .container{
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 30px;
+    justify-content: center;
+
+
+    width: 85%;
+    margin: auto;
+}
+.cardclass img{
+    height:200px;
+    width: 200px;
+    display: block;
+    margin: 0 auto;
+}
+h1{
+ text-align: center;
+ color: #fff;
+ font-family: "Luckiest Guy", cursive;
+;
+ padding: 10px 0px;   
+}

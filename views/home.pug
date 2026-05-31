@@ -1,0 +1,47 @@
+extend base.pug 
+block scripts 
+    script(src='/static/index.js')
+block style 
+    style 
+        include ../static/style.css
+block content 
+        
+            section#introSection 
+                h3 Rhythm Starts Here
+                div.small Eat Sleep Dance Repeat
+
+
+            section#mission 
+                h2 Our Mission
+                div.card 
+                    h3 Feel The Rhythm
+                    div.card-box 
+                        div.card-img 
+                            img(src="/static/d1.png", alt="")
+                        div.card-content 
+                            p worlds best dance academy
+                div.card 
+                    h3 move with passion    
+
+                    div.card-box 
+                        div.card-img 
+                            img(src="/static/d2.png", alt="")
+                        div.card-content 
+                            p india's most talented mentor's guidance.
+                div.card 
+                    h3 Express Your Talent    
+
+                    div.card-box 
+                        div.card-img 
+                            img(src="/static/d3.png", alt="")
+                        div.card-content 
+                            p complete yout dream to be a dancer
+    
+            section#sponsorSection
+                h3 Our Sponsors 
+                div#sponsors
+                    img(src="/static/pic.png", alt="" class ="spimages")
+                    img(src="/static/pic1.png", alt="" class ="spimages")
+                    img(src="/static/pic2.png", alt="" class ="spimages")
+                    img(src="/static/pic3.png", alt="" class ="spimages")
+                    img(src="/static/pic4.png", alt="" class ="spimages")

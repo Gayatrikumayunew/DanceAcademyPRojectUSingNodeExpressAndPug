@@ -1,0 +1,68 @@
+h2{
+    text-align: center;
+    color: white;
+    font-family: "Luckiest Guy", cursive;
+    padding: 10px;
+    padding-top: 30px;
+    font-size: 30px;
+
+
+}
+.main{
+background: linear-gradient(to right, #fa85f7, #50adf2);
+height: 75vh;
+}
+.myform{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+
+}
+.myInput{
+    width: 40%;
+    padding: 8px ;
+    margin: 8px;
+    font-size: 18px;
+    outline: none;
+    color: #161616;
+
+    background: transparent;
+    border: none;
+        border-bottom: 2px solid #3e3c3c;
+
+
+}
+.myInput:focus{
+    border-bottom: 2px solid #ffffff;
+
+}
+input::placeholder{
+    color: #4f4545;
+    font-size: 13px;
+}
+input:focus::placeholder{
+    opacity: 0;
+    transition: 0.3s;
+}button{
+    width: 150px;
+    margin: auto;
+    margin-top: 38px;
+    cursor: pointer;
+        font-family: "Luckiest Guy", cursive;
+        color: #EAEAEA;
+        background-color: #8d42ab;
+        outline: none;
+        padding: 10px 0px;
+        border-radius: 8px;
+        border: none;
+        transition: 0.3s;
+
+
+}
+button:hover{
+    transform: scale(1.05);
+        box-shadow: 0 0 20px #A908E9;
+
+}

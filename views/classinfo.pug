@@ -1,0 +1,36 @@
+extend base.pug 
+block scripts 
+    script(src='/static/index.js')
+block style 
+    style 
+        include ../static/style.css
+        include ../static/classinfo.css
+
+block content 
+    div.main 
+        h1 Our Classes
+        div.container 
+            div.cardclass 
+                h2 Hip Hop 
+                p Experience the energy of Hip Hop dance with powerful moves, rhythm, and freestyle expression.
+                img(src="../static/hiphop.png", alt="")
+                button 
+                    | Learn More
+            div.cardclass 
+                h2 Bharatanatyam
+                p Discover the beauty of Bharatanatyam through graceful expressions, classical movements, and rich cultural tradition.
+                img(src="../static/bharat.png", alt="")
+                button 
+                    | Learn More
+            div.cardclass 
+                h2 Kathakali
+                p Experience the storytelling art of Kathakali with expressive gestures, vibrant costumes, and powerful performances..
+                img(src="../static/kathkali.png", alt="")
+                button 
+                    | Learn More
+            div.cardclass 
+                h2 Belly Dance
+                p Feel the elegance of Belly Dance with graceful movements, rhythmic expressions, and flowing body coordination
+                img(src="../static/belly.png", alt="")
+                button 
+                    | Learn More                        
